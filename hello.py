@@ -16,9 +16,9 @@ class Product:
 
     #Setter
     @price.setter
-    def price(self,new_price):
-        if new_price > 0:
-            self.__price=new_price
+    def Name(self,name):
+        if name > 0:
+            self.__price=name
         else:
             print("Invalid price!")
 
