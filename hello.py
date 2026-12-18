@@ -4,7 +4,7 @@
 
 # Setter is to modify the attribute's value
 
-class Product:
+class Main:
     def __init__(self,price):
         self.__price=price
 
@@ -16,9 +16,9 @@ class Product:
 
     #Setter
     @price.setter
-    def Name(self,name):
-        if name > 0:
-            self.__price=name
+    def price(self,price):
+        if self.__price > 0:
+            self.__price=price
         else:
             print("Invalid price!")
 
@@ -42,3 +42,21 @@ class Product:
 
     def Hello():
         print("Hello bro")
+
+
+class Product:
+    def __init__(self,price):
+        self.__price=price
+
+    def Git_practice():
+        print("I am practicing github")
+
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
