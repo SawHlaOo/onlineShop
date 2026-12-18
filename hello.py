@@ -35,3 +35,10 @@ product1.price=-150000
 print(product1.price)
  #15000
 
+
+class Product:
+    def __init__(self,price):
+        self.__price=price
+
+    def Hello():
+        print("Hello bro")
