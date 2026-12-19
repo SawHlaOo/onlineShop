@@ -4,7 +4,7 @@
 
 # Setter is to modify the attribute's value
 
-class Main:
+class Hello:
     def __init__(self,price):
         self.__price=price
 
@@ -60,3 +60,84 @@ class Product:
 
     def Eating():
         print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+class Product:
+
+
+    def __init__(self,price):
+        self.__price=price
+
+    def Eating():
+        print("Eating")
+
+fix/error
+
+
